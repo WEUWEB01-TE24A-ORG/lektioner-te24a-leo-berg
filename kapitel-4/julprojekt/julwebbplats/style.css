@@ -13,3 +13,75 @@ img {
     max-width: 100%;
     height: auto;
 }
+body{
+    background-color: rgb(20, 110, 6);
+}
+.kontainer{
+    background-color: rgb(151, 12, 12);
+    width: 800px;
+    margin: auto;
+}
+
+header{
+
+    h1{
+        font-family: "kavoon", serif;
+        font-size: 60px;
+        text-align: center;
+        background-color: #7b0b0b;
+        padding: 50px;
+        width: 700px;
+        margin-left: 350px;
+        color: rgb(238, 238, 238)    ;
+    }
+    nav{
+        margin-top: 15px;
+text-align: center;
+        a{
+background-color: #7b0b0b;
+color: #ffffff;
+text-decoration: none;
+padding: 10px;
+        }
+        a:hover{
+            background-color: #ed3535;
+        }
+        a.aktiv{
+            background-color: #ed3535;
+        }
+    }
+}
+main{
+    h2{
+background-color: #7b0b0b;
+padding: 20px;
+width: 150px;
+color: white;
+margin-left: 650px;
+margin-top: 50px;
+margin-bottom: 20px;
+    }
+    figure{
+        width: 400px;
+        padding: 20px;
+    background-color: #800d0d;
+    color: white;
+    margin: auto;
+    text-align: center;
+    
+        img{
+
+        }
+        figcaption{
+
+        }
+        p{
+
+        }
+    }
+}
+footer{
+    p{
+    
+    }
+}
